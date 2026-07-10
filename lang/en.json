@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Afnan Global Imports LLC | International Sourcing, Import & Trade Consultancy",
+    "description": "Afnan Global Imports LLC — international general trading, import and sourcing consultancy based in Sharjah, UAE. Raw materials, petrochemicals, electronics, machinery, automotive and custom sourcing via partners in China and worldwide."
+  },
+  "nav": {
+    "about": "About",
+    "products": "Products",
+    "how": "How It Works",
+    "why": "Why Us",
+    "contact": "Contact",
+    "quote": "Request a Quote"
+  },
+  "hero": {
+    "headline": "International Sourcing, Import & Trade Consultancy",
+    "subline": "We supply raw materials, petrochemical products, electronics, industrial machinery and automotive parts — and source virtually any product on your behalf through our partner network across China and the world.",
+    "cta_quote": "Request a Quote",
+    "cta_whatsapp": "WhatsApp Us",
+    "cta_wechat": "WeChat"
+  },
+  "about": {
+    "eyebrow": "Who We Are",
+    "title": "About Afnan Global Imports",
+    "intro": "Afnan Global Imports LLC is a general trading and import consultancy connecting buyers across the GCC with reliable manufacturers and suppliers worldwide. We handle sourcing, negotiation, logistics and documentation so you can focus on your business.",
+    "card1_title": "Import & Trading",
+    "card1_text": "We import and trade a wide range of goods across industries, managing every step from purchase order to final delivery with full transparency.",
+    "card2_title": "Sourcing On Your Behalf",
+    "card2_text": "Can't find what you need listed? As your sourcing agent, we locate, vet and order any product from our global partner network — even items not shown on this site.",
+    "card3_title": "Import Consultancy",
+    "card3_text": "From market analysis to customs documentation, our consultancy services help you enter new markets and import with confidence and compliance."
+  },
+  "products": {
+    "eyebrow": "What We Trade",
+    "title": "Products & Markets",
+    "subtitle": "A snapshot of the categories we regularly source and trade — and if it isn't listed, we can still get it for you.",
+    "raw_title": "Raw Materials",
+    "raw_text": "Metals, minerals, polymers and industrial raw materials sourced from vetted global suppliers.",
+    "petro_title": "Petrochemical Products",
+    "petro_text": "Polymers, solvents and derivative petrochemical products for industrial and manufacturing use.",
+    "electronics_title": "Electronics",
+    "electronics_text": "Consumer and industrial electronics, components and accessories sourced directly from manufacturers.",
+    "machinery_title": "Industrial Machinery",
+    "machinery_text": "Manufacturing, construction and processing machinery, along with spare parts and consumables.",
+    "automotive_title": "Automotive Products",
+    "automotive_text": "Genuine and aftermarket automotive parts, accessories and vehicle-related equipment.",
+    "other_title": "Other Products",
+    "other_text": "Any product not listed here — tell us what you need and we'll source, quote and deliver it through our partner network.",
+    "cta": "Don't see your product? We'll source it for you."
+  },
+  "how": {
+    "eyebrow": "Our Process",
+    "title": "How It Works",
+    "subtitle": "A simple, transparent process from your first message to final delivery.",
+    "step1_title": "Request Submission",
+    "step1_text": "Tell us what you need — product, quantity, specifications and destination.",
+    "step2_title": "Quotation",
+    "step2_text": "We source competitive pricing and send you a clear, itemized quotation.",
+    "step3_title": "Order Placement",
+    "step3_text": "Once confirmed, we place the order through our vetted partner network, including China.",
+    "step4_title": "Delivery & Documentation",
+    "step4_text": "We handle shipping, customs documentation and delivery to your door."
+  },
+  "why": {
+    "eyebrow": "Our Advantage",
+    "title": "Why Choose Us",
+    "subtitle": "We combine local market knowledge with a truly global partner network to deliver reliable, cost-effective trade solutions.",
+    "point1": "Global partner network, including strong ties across China and Asia",
+    "point2": "In-depth market analysis to guide sourcing and pricing decisions",
+    "point3": "End-to-end import handling — from order to customs to delivery",
+    "point4": "Transparent quotations with no hidden fees"
+  },
+  "contact": {
+    "eyebrow": "Get In Touch",
+    "title": "Contact Us",
+    "subtitle": "Send us your request and we'll respond with a quotation as soon as possible.",
+    "address_label": "Address",
+    "address": "Shop 32, Street 11, Industrial Area 2, Industrial Area, Sharjah, United Arab Emirates",
+    "phone_label": "Phone",
+    "email_label": "Email",
+    "wechat_label": "WeChat",
+    "wechat_placeholder": "WeChat QR",
+    "form_name": "Full Name",
+    "form_name_ph": "Your full name",
+    "form_company": "Company",
+    "form_company_ph": "Your company name",
+    "form_email": "Email",
+    "form_email_ph": "you@company.com",
+    "form_email_invalid": "Please enter a valid email address.",
+    "form_phone": "Phone",
+    "form_phone_ph": "+971 5X XXX XXXX",
+    "form_message": "Product / Request Details",
+    "form_message_ph": "Tell us what you need — product, quantity, specifications, destination...",
+    "form_required": "This field is required.",
+    "form_submit": "Send Request",
+    "form_success": "Thank you! Your request has been sent. We'll get back to you shortly.",
+    "form_error": "Something went wrong. Please try again or contact us directly via WhatsApp or email."
+  },
+  "footer": {
+    "blurb": "Afnan Global Imports LLC is a general trading, import and sourcing consultancy connecting buyers across the GCC with trusted partners worldwide.",
+    "quick_links_title": "Quick Links",
+    "useful_links_title": "Useful Links",
+    "contact_title": "Contact",
+    "chamber": "Sharjah Chamber of Commerce",
+    "customs": "Dubai Customs",
+    "dpworld": "DP World",
+    "gulfood": "Gulfood",
+    "rights": "All rights reserved."
+  }
+}

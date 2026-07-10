@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "阿弗南环球贸易有限公司（Afnan Global Imports LLC）| 国际采购、进口与贸易咨询",
+    "description": "阿弗南环球贸易有限公司总部位于阿联酋沙迦，是一家国际综合贸易、进口与采购咨询公司，业务涵盖原材料、石化产品、电子产品、机械设备、汽车配件，并通过中国及全球合作伙伴网络为客户定制采购各类产品。"
+  },
+  "nav": {
+    "about": "关于我们",
+    "products": "产品与市场",
+    "how": "合作流程",
+    "why": "为何选择我们",
+    "contact": "联系我们",
+    "quote": "获取报价"
+  },
+  "hero": {
+    "headline": "国际采购、进口与贸易咨询服务",
+    "subline": "我们提供原材料、石化产品、电子产品、工业机械及汽车配件，并通过遍布中国及全球的合作伙伴网络，代表客户采购几乎任何产品。",
+    "cta_quote": "获取报价",
+    "cta_whatsapp": "WhatsApp 咨询",
+    "cta_wechat": "微信咨询"
+  },
+  "about": {
+    "eyebrow": "公司简介",
+    "title": "关于阿弗南环球贸易",
+    "intro": "阿弗南环球贸易有限公司是一家综合贸易与进口咨询公司，致力于将海湾地区的采购商与全球可靠的制造商及供应商连接起来。我们负责采购、谈判、物流及单证事务，让您专注于自身业务发展。",
+    "card1_title": "进口与贸易",
+    "card1_text": "我们在多个行业开展进口与贸易业务，从下单到最终交付的每一环节均全程透明管理。",
+    "card2_title": "代客采购服务",
+    "card2_text": "找不到您需要的产品？作为您的采购代理，我们将通过全球合作伙伴网络寻找、审核并订购任何产品——即使该产品未在网站上列出。",
+    "card3_title": "进口咨询服务",
+    "card3_text": "从市场分析到海关单证，我们的咨询服务帮助您安全、合规地进入新市场并顺利完成进口。"
+  },
+  "products": {
+    "eyebrow": "经营范围",
+    "title": "产品与市场",
+    "subtitle": "以下是我们经常采购与经营的产品类别概览——如果您需要的产品未列出，我们同样可以为您采购。",
+    "raw_title": "原材料",
+    "raw_text": "来自全球审核合格供应商的金属、矿产、聚合物及各类工业原材料。",
+    "petro_title": "石化产品",
+    "petro_text": "适用于工业与制造用途的聚合物、溶剂及各类石化衍生产品。",
+    "electronics_title": "电子产品",
+    "electronics_text": "直接从制造商采购的消费类及工业类电子产品、元器件与配件。",
+    "machinery_title": "工业机械",
+    "machinery_text": "制造、建筑及加工类机械设备，以及相应的备件与耗材。",
+    "automotive_title": "汽车产品",
+    "automotive_text": "原厂及副厂汽车零部件、配件及相关车辆设备。",
+    "other_title": "其他产品",
+    "other_text": "此处未列出的任何产品——告诉我们您的需求，我们将通过合作伙伴网络为您采购、报价并交付。",
+    "cta": "没有找到您需要的产品？我们可以为您采购。"
+  },
+  "how": {
+    "eyebrow": "合作流程",
+    "title": "合作流程",
+    "subtitle": "从初次沟通到最终交付，流程简单透明。",
+    "step1_title": "提交需求",
+    "step1_text": "告诉我们您的需求——产品、数量、规格及目的地。",
+    "step2_title": "获取报价",
+    "step2_text": "我们为您争取有竞争力的价格，并提供清晰、详细的报价单。",
+    "step3_title": "全球下单",
+    "step3_text": "确认订单后，我们通过审核合格的合作伙伴网络（含中国）安排下单。",
+    "step4_title": "交付与单证",
+    "step4_text": "我们负责运输、海关单证办理及送货上门。"
+  },
+  "why": {
+    "eyebrow": "我们的优势",
+    "title": "为何选择我们",
+    "subtitle": "我们将本地市场经验与真正的全球合作伙伴网络相结合，为您提供可靠、具有成本效益的贸易解决方案。",
+    "point1": "覆盖中国及亚洲各地的全球合作伙伴网络",
+    "point2": "深入的市场分析，助力采购与定价决策",
+    "point3": "从下单、清关到交付的一站式进口服务",
+    "point4": "报价透明，无隐藏费用"
+  },
+  "contact": {
+    "eyebrow": "联系我们",
+    "title": "联系我们",
+    "subtitle": "请提交您的需求，我们将尽快为您提供报价。",
+    "address_label": "地址",
+    "address": "阿联酋沙迦工业区2区11街32号商铺（Shop 32, Street 11, Industrial Area 2, Industrial Area, Sharjah, United Arab Emirates）",
+    "phone_label": "电话",
+    "email_label": "邮箱",
+    "wechat_label": "微信",
+    "wechat_placeholder": "微信二维码",
+    "form_name": "姓名",
+    "form_name_ph": "请输入您的姓名",
+    "form_company": "公司名称",
+    "form_company_ph": "请输入您的公司名称",
+    "form_email": "邮箱",
+    "form_email_ph": "you@company.com",
+    "form_email_invalid": "请输入有效的邮箱地址。",
+    "form_phone": "电话",
+    "form_phone_ph": "+971 5X XXX XXXX",
+    "form_message": "产品／需求详情",
+    "form_message_ph": "请告诉我们您的需求——产品、数量、规格、目的地……",
+    "form_required": "此项为必填项。",
+    "form_submit": "提交需求",
+    "form_success": "感谢您的提交！我们已收到您的请求，将尽快与您联系。",
+    "form_error": "提交失败，请重试，或直接通过 WhatsApp 或邮箱与我们联系。"
+  },
+  "footer": {
+    "blurb": "阿弗南环球贸易有限公司是一家综合贸易、进口与采购咨询公司，致力于将海湾地区采购商与全球可信赖的合作伙伴连接起来。",
+    "quick_links_title": "快速链接",
+    "useful_links_title": "常用链接",
+    "contact_title": "联系方式",
+    "chamber": "沙迦工商会",
+    "customs": "迪拜海关",
+    "dpworld": "DP World 环球港务",
+    "gulfood": "Gulfood 中东食品展",
+    "rights": "版权所有，翻印必究。"
+  }
+}

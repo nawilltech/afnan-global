@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Afnan Global Imports LLC | Internationale Beschaffung, Import- und Handelsberatung",
+    "description": "Afnan Global Imports LLC — internationale Handels-, Import- und Beschaffungsberatung mit Sitz in Sharjah, VAE. Rohstoffe, Petrochemikalien, Elektronik, Maschinen, Automobilprodukte und individuelle Beschaffung über Partner in China und weltweit."
+  },
+  "nav": {
+    "about": "Über uns",
+    "products": "Produkte",
+    "how": "Ablauf",
+    "why": "Warum wir",
+    "contact": "Kontakt",
+    "quote": "Angebot anfordern"
+  },
+  "hero": {
+    "headline": "Internationale Beschaffung, Import- und Handelsberatung",
+    "subline": "Wir liefern Rohstoffe, petrochemische Produkte, Elektronik, Industriemaschinen und Automobilteile — und beschaffen praktisch jedes Produkt in Ihrem Auftrag über unser Partnernetzwerk in China und weltweit.",
+    "cta_quote": "Angebot anfordern",
+    "cta_whatsapp": "WhatsApp kontaktieren",
+    "cta_wechat": "WeChat"
+  },
+  "about": {
+    "eyebrow": "Wer wir sind",
+    "title": "Über Afnan Global Imports",
+    "intro": "Afnan Global Imports LLC ist eine Handels- und Importberatung, die Käufer im gesamten GCC-Raum mit zuverlässigen Herstellern und Lieferanten weltweit verbindet. Wir übernehmen Beschaffung, Verhandlung, Logistik und Dokumentation, damit Sie sich auf Ihr Geschäft konzentrieren können.",
+    "card1_title": "Import & Handel",
+    "card1_text": "Wir importieren und handeln mit einer breiten Palette von Waren über verschiedene Branchen hinweg und steuern jeden Schritt von der Bestellung bis zur endgültigen Lieferung mit voller Transparenz.",
+    "card2_title": "Beschaffung in Ihrem Auftrag",
+    "card2_text": "Sie finden nicht, was Sie suchen? Als Ihr Beschaffungsagent finden, prüfen und bestellen wir jedes Produkt aus unserem globalen Partnernetzwerk — auch Artikel, die nicht auf dieser Website aufgeführt sind.",
+    "card3_title": "Importberatung",
+    "card3_text": "Von der Marktanalyse bis zur Zolldokumentation helfen Ihnen unsere Beratungsleistungen, neue Märkte zu erschließen und sicher sowie vorschriftsgemäß zu importieren."
+  },
+  "products": {
+    "eyebrow": "Was wir handeln",
+    "title": "Produkte & Märkte",
+    "subtitle": "Ein Überblick über die Kategorien, die wir regelmäßig beschaffen und handeln — und sollte etwas nicht aufgeführt sein, können wir es dennoch für Sie besorgen.",
+    "raw_title": "Rohstoffe",
+    "raw_text": "Metalle, Mineralien, Polymere und industrielle Rohstoffe von geprüften Lieferanten weltweit.",
+    "petro_title": "Petrochemische Produkte",
+    "petro_text": "Polymere, Lösungsmittel und petrochemische Folgeprodukte für den industriellen und gewerblichen Einsatz.",
+    "electronics_title": "Elektronik",
+    "electronics_text": "Konsum- und Industrieelektronik, Komponenten und Zubehör direkt von Herstellern bezogen.",
+    "machinery_title": "Industriemaschinen",
+    "machinery_text": "Maschinen für Fertigung, Bau und Verarbeitung sowie Ersatzteile und Verbrauchsmaterialien.",
+    "automotive_title": "Automobilprodukte",
+    "automotive_text": "Original- und Ersatzteile für Fahrzeuge, Zubehör und fahrzeugbezogene Ausrüstung.",
+    "other_title": "Weitere Produkte",
+    "other_text": "Jedes hier nicht aufgeführte Produkt — teilen Sie uns Ihren Bedarf mit, und wir beschaffen, kalkulieren und liefern es über unser Partnernetzwerk.",
+    "cta": "Ihr Produkt ist nicht dabei? Wir beschaffen es für Sie."
+  },
+  "how": {
+    "eyebrow": "Unser Ablauf",
+    "title": "So funktioniert es",
+    "subtitle": "Ein einfacher, transparenter Ablauf von Ihrer ersten Anfrage bis zur endgültigen Lieferung.",
+    "step1_title": "Anfrage",
+    "step1_text": "Teilen Sie uns mit, was Sie benötigen — Produkt, Menge, Spezifikationen und Bestimmungsort.",
+    "step2_title": "Angebot",
+    "step2_text": "Wir ermitteln wettbewerbsfähige Preise und senden Ihnen ein klares, detailliertes Angebot.",
+    "step3_title": "Bestellung",
+    "step3_text": "Nach Bestätigung geben wir die Bestellung über unser geprüftes Partnernetzwerk auf, einschließlich China.",
+    "step4_title": "Lieferung & Dokumentation",
+    "step4_text": "Wir übernehmen Versand, Zolldokumentation und Lieferung direkt zu Ihnen."
+  },
+  "why": {
+    "eyebrow": "Unsere Stärken",
+    "title": "Warum uns wählen",
+    "subtitle": "Wir verbinden lokale Marktkenntnisse mit einem wirklich globalen Partnernetzwerk, um zuverlässige und kosteneffiziente Handelslösungen zu liefern.",
+    "point1": "Globales Partnernetzwerk mit starken Verbindungen in China und Asien",
+    "point2": "Fundierte Marktanalysen zur Unterstützung von Beschaffungs- und Preisentscheidungen",
+    "point3": "Durchgängige Importabwicklung — von der Bestellung über den Zoll bis zur Lieferung",
+    "point4": "Transparente Angebote ohne versteckte Kosten"
+  },
+  "contact": {
+    "eyebrow": "Kontaktieren Sie uns",
+    "title": "Kontakt",
+    "subtitle": "Senden Sie uns Ihre Anfrage, und wir melden uns so schnell wie möglich mit einem Angebot.",
+    "address_label": "Adresse",
+    "address": "Shop 32, Street 11, Industrial Area 2, Industrial Area, Sharjah, Vereinigte Arabische Emirate",
+    "phone_label": "Telefon",
+    "email_label": "E-Mail",
+    "wechat_label": "WeChat",
+    "wechat_placeholder": "WeChat-QR-Code",
+    "form_name": "Vollständiger Name",
+    "form_name_ph": "Ihr vollständiger Name",
+    "form_company": "Unternehmen",
+    "form_company_ph": "Name Ihres Unternehmens",
+    "form_email": "E-Mail",
+    "form_email_ph": "sie@unternehmen.com",
+    "form_email_invalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    "form_phone": "Telefon",
+    "form_phone_ph": "+971 5X XXX XXXX",
+    "form_message": "Produkt- / Anfragedetails",
+    "form_message_ph": "Teilen Sie uns mit, was Sie benötigen — Produkt, Menge, Spezifikationen, Bestimmungsort ...",
+    "form_required": "Dieses Feld ist erforderlich.",
+    "form_submit": "Anfrage senden",
+    "form_success": "Vielen Dank! Ihre Anfrage wurde gesendet. Wir melden uns in Kürze bei Ihnen.",
+    "form_error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder kontaktieren Sie uns direkt über WhatsApp oder E-Mail."
+  },
+  "footer": {
+    "blurb": "Afnan Global Imports LLC ist eine Handels-, Import- und Beschaffungsberatung, die Käufer im gesamten GCC-Raum mit vertrauenswürdigen Partnern weltweit verbindet.",
+    "quick_links_title": "Schnellzugriff",
+    "useful_links_title": "Nützliche Links",
+    "contact_title": "Kontakt",
+    "chamber": "Handelskammer Sharjah",
+    "customs": "Dubai Zollbehörde",
+    "dpworld": "DP World",
+    "gulfood": "Gulfood",
+    "rights": "Alle Rechte vorbehalten."
+  }
+}
