@@ -409,6 +409,7 @@ img { max-width: 100%; display: block; }
 .contact-detail i { color: var(--accent-light); font-size: 1.2rem; margin-top: 0.2rem; }
 .contact-label { display: block; font-weight: 700; color: var(--white); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.15rem; }
 .contact-detail p, .contact-detail a { color: rgba(255,255,255,0.85); margin: 0; }
+.contact-detail p:not(:last-child) { margin-bottom: 0.2rem; }
 .contact-detail a:hover { color: var(--accent-light); }
 
 .contact-buttons { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 1.5rem; }
