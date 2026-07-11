@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Afnan Global Imports LLC | Internationale Beschaffung, Import- und Handelsberatung",
-    "description": "Afnan Global Imports LLC — internationale Handels-, Import- und Beschaffungsberatung mit Sitz in Sharjah, VAE. Rohstoffe, Petrochemikalien, Elektronik, Maschinen, Automobilprodukte und individuelle Beschaffung über Partner in China und weltweit."
+    "title": "Afnan Global Imports LLC | Handels- & Beschaffungsberatung, VAE",
+    "description": "Handels- und Beschaffungsberatung in Sharjah, VAE: Rohstoffe, Petrochemikalien, Elektronik, Maschinen & Autoteile über Partner in China. Angebot anfordern."
   },
   "nav": {
     "about": "Über uns",
@@ -79,6 +79,11 @@
     "email_label": "E-Mail",
     "wechat_label": "WeChat",
     "wechat_placeholder": "WeChat-QR-Code",
+    "form_inquiry_type": "Art der Anfrage",
+    "form_inquiry_quote": "Angebot anfordern",
+    "form_inquiry_consultation": "Beratung",
+    "form_inquiry_general": "Allgemeine Anfrage",
+    "form_inquiry_partnership": "Partnerschaft",
     "form_name": "Vollständiger Name",
     "form_name_ph": "Ihr vollständiger Name",
     "form_company": "Unternehmen",

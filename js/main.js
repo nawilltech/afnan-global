@@ -1,7 +1,7 @@
 /* =========================================================
    Afnan Global Imports LLC — Site behavior
    Navbar scroll state, scroll-spy, smooth scroll, scroll-reveal,
-   contact form.
+   hero slider, contact form.
    ========================================================= */
 (function () {
   'use strict';
@@ -11,9 +11,45 @@
     initSmoothScroll();
     initScrollSpy();
     initScrollReveal();
+    initHeroSlider();
     initBackToTop();
     initContactForm();
   });
+
+  /* ---------- Hero image slider ---------- */
+  function initHeroSlider() {
+    var slides = document.querySelectorAll('.hero-slide');
+    var dots = document.querySelectorAll('.hero-dot');
+    if (!slides.length) return;
+
+    var current = 0;
+    var intervalMs = 6000;
+    var timer = null;
+
+    function show(index) {
+      slides[current].classList.remove('active');
+      if (dots[current]) dots[current].classList.remove('active');
+      current = (index + slides.length) % slides.length;
+      slides[current].classList.add('active');
+      if (dots[current]) dots[current].classList.add('active');
+    }
+
+    function next() { show(current + 1); }
+
+    function startTimer() {
+      clearInterval(timer);
+      timer = setInterval(next, intervalMs);
+    }
+
+    dots.forEach(function (dot, i) {
+      dot.addEventListener('click', function () {
+        show(i);
+        startTimer();
+      });
+    });
+
+    startTimer();
+  }
 
   /* ---------- Navbar solid background on scroll ---------- */
   function initNavbarScroll() {
@@ -131,6 +167,21 @@
         errorBox.classList.remove('d-none');
         console.warn('Web3Forms access_key is not configured. See README for setup instructions.');
         return;
+      }
+
+      // Route the subject line by inquiry type so the sales team can triage at a glance,
+      // regardless of which language the visitor submitted the form in.
+      var inquirySubjects = {
+        quote: 'New Quote Request',
+        consultation: 'Consultation Request',
+        general: 'General Inquiry',
+        partnership: 'Partnership Inquiry'
+      };
+      var inquiryType = form.querySelector('select[name="inquiry_type"]');
+      var subjectField = form.querySelector('input[name="subject"]');
+      if (inquiryType && subjectField) {
+        var label = inquirySubjects[inquiryType.value] || inquirySubjects.quote;
+        subjectField.value = label + ' — Afnan Global Imports Website';
       }
 
       setLoading(true);

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Afnan Global Imports LLC | International Sourcing, Import & Trade Consultancy",
-    "description": "Afnan Global Imports LLC — international general trading, import and sourcing consultancy based in Sharjah, UAE. Raw materials, petrochemicals, electronics, machinery, automotive and custom sourcing via partners in China and worldwide."
+    "title": "Afnan Global Imports LLC | Trading & Sourcing Consultancy, UAE",
+    "description": "Sharjah, UAE trading & sourcing consultancy: raw materials, petrochemicals, electronics, machinery & automotive parts via partners in China. Get a free quote."
   },
   "nav": {
     "about": "About",
@@ -79,6 +79,11 @@
     "email_label": "Email",
     "wechat_label": "WeChat",
     "wechat_placeholder": "WeChat QR",
+    "form_inquiry_type": "Inquiry Type",
+    "form_inquiry_quote": "Request a Quote",
+    "form_inquiry_consultation": "Consultation",
+    "form_inquiry_general": "General Inquiry",
+    "form_inquiry_partnership": "Partnership",
     "form_name": "Full Name",
     "form_name_ph": "Your full name",
     "form_company": "Company",

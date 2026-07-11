@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "阿弗南环球贸易有限公司（Afnan Global Imports LLC）| 国际采购、进口与贸易咨询",
-    "description": "阿弗南环球贸易有限公司总部位于阿联酋沙迦，是一家国际综合贸易、进口与采购咨询公司，业务涵盖原材料、石化产品、电子产品、机械设备、汽车配件，并通过中国及全球合作伙伴网络为客户定制采购各类产品。"
+    "title": "阿弗南环球贸易 | 国际贸易与采购咨询服务",
+    "description": "阿联酋沙迦贸易与采购咨询公司：原材料、石化产品、电子产品、机械设备及汽车配件，通过中国合作伙伴网络采购。立即获取报价。"
   },
   "nav": {
     "about": "关于我们",
@@ -79,6 +79,11 @@
     "email_label": "邮箱",
     "wechat_label": "微信",
     "wechat_placeholder": "微信二维码",
+    "form_inquiry_type": "咨询类型",
+    "form_inquiry_quote": "获取报价",
+    "form_inquiry_consultation": "咨询服务",
+    "form_inquiry_general": "一般咨询",
+    "form_inquiry_partnership": "合作洽谈",
     "form_name": "姓名",
     "form_name_ph": "请输入您的姓名",
     "form_company": "公司名称",

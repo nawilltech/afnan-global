@@ -11,23 +11,39 @@ js/main.js         # navbar, scroll-spy, scroll-reveal, contact form
 lang/en.json       # English strings
 lang/de.json       # German strings
 lang/zh.json       # Simplified Chinese strings
-assets/            # logo, favicon, wechat-qr
+assets/
+  hero/            # 3 hero slider background photos
+  about/           # 3 photos, one per About card
+  products/        # product category photos (2 per category where available, for hover crossfade)
+  brand/           # logo.png (navy), logo-white.png, logo-mark.png
+  icons/           # favicon.ico, favicon-16/32.png, apple-touch-icon.png, icon-512-pwa.png
+  contact/         # wechat-qr.png
+  brand-assets/    # unused duplicate brand-kit exports kept for reference, not linked by the site
 ```
 
-## 1. Replace logo, favicon and QR images
-Real logo/favicon files are already in place at `assets/logo.png`, `assets/logo-white.png`,
-`assets/favicon.ico`, `assets/apple-touch-icon.png` (copies of the brand kit files also live in
-`assets/brand-assets/`). To swap them, just overwrite the files at those exact paths — the
-navbar/footer reference them directly, with a text fallback ("AFNAN GLOBAL") if a file is missing
-or fails to load.
+## 1. Replace logo, favicon, QR and content images
+Real logo/favicon files are in `assets/brand/` and `assets/icons/`. To swap them, overwrite the
+files at those exact paths — the navbar/footer reference them directly, with a text fallback
+("AFNAN GLOBAL") if a file is missing or fails to load.
 
-**WeChat QR:** drop your real QR code image at `assets/wechat-qr.png`. Until it exists, the
-contact section shows a placeholder box automatically (no code changes needed).
+**WeChat QR:** the real QR code is in place at `assets/contact/wechat-qr.png` (cropped to remove
+the "scan to add me" caption baked into the original export, keeping the full scannable pattern
+with its quiet-zone margin intact). Replace this file to update the QR; if it's ever removed, the
+contact section falls back to a placeholder box automatically.
 
-There is no photo gallery section on the site — it was dropped since there were no real
-operations photos to show (placeholder/stock images would have misrepresented the business).
-If you'd like to add one later once you have real photos, it can be reintroduced as a new section
-following the same pattern as the other sections (Bootstrap grid + `data-i18n` copy).
+**Hero slider / About / Product photos:** each lives in its matching `assets/hero/`, `assets/about/`,
+`assets/products/` folder. Filenames are self-descriptive (e.g. `product-electronics-1.jpg`).
+Product cards use two images per category where available — the second (`-2`) crossfades in on
+hover — so keep both filenames if you replace them, or drop the `product-img-hover` `<img>` in
+`index.html` for a category that only has one photo (see "Other Products" for that pattern).
+
+These photos are saved as JPEG (not PNG) — the source exports were flat, photographic PNGs at
+2–2.5MB each; converting to JPEG at quality 82 cut total asset weight from ~19MB to ~3.6MB with
+no visible quality loss. Keep new replacements as JPEG for the same reason, and reuse the existing
+resolution (hero: 1920×1080, about/products: 800×600) rather than uploading much larger originals.
+
+There is no separate photo gallery section on the site — operations photos are woven directly into
+the Hero, About and Products sections instead.
 
 ## 2. Set your Web3Forms access key (contact form)
 1. Go to https://web3forms.com and get a free access key (just enter your email, no signup).
@@ -58,7 +74,16 @@ hex values (deep navy `#0A2540`, gold `#C9A227`, etc.) with an inline comment. R
 final values from the brand kit; every component references these variables, so the whole site
 updates automatically.
 
-## 5. Deploy to Vercel
+## 5. SEO — confirm the domain once deployed
+The `<title>` and meta description were tightened to fit within Google's ~60/~160 character
+display limits (the originals were being truncated in search results), and an `Organization`
+JSON-LD block was added in `<head>` for richer search/Knowledge Graph eligibility. The JSON-LD
+`url` and `logo` fields currently assume `https://www.afnanglobalimport.com/` (inferred from the
+contact email domain) — update those two fields once the real production domain is confirmed, and
+consider adding a `<link rel="canonical">` tag at that point too (skipped for now since guessing
+wrong would be worse than omitting it).
+
+## 6. Deploy to Vercel
 No build step required — this is a static site.
 
 **Via CLI:**
