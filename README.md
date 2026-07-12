@@ -45,18 +45,33 @@ resolution (hero: 1920×1080, about/products: 800×600) rather than uploading mu
 There is no separate photo gallery section on the site — operations photos are woven directly into
 the Hero, About and Products sections instead.
 
-## 2. Set your Web3Forms access key (contact form)
-1. Go to https://web3forms.com and get a free access key (just enter your email, no signup).
-2. Open `index.html`, find the contact form (`id="contactForm"`), and replace:
-   ```html
-   <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY_HERE">
-   ```
-   with your real key.
-3. Prefer Form.io instead? Change the form's `action` attribute to your Form.io endpoint and
-   adjust the fetch handler in `js/main.js` (`initContactForm`) if the response shape differs.
+## 2. Contact form (Formspree)
+The form posts to Formspree at `https://formspree.io/f/xgogwbql` (set as the form's `action` in
+`index.html`) — submissions land in the inbox connected to that Formspree form. No access key is
+needed in the page itself; the endpoint URL *is* the credential, so treat it the same as you would
+an email address (don't reuse it for an unrelated site).
 
-Until a real key is set, the form will show the translated error message instead of submitting
-(this is intentional — it prevents silent failures).
+To point the site at a different Formspree form (new project, different inbox, etc.):
+1. Create a form at https://formspree.io and copy its endpoint URL.
+2. In `index.html`, update the contact `<form>`'s `action` attribute to the new URL.
+3. No other changes needed — field names (`_subject`, `_gotcha`, `email`, etc.) are Formspree
+   conventions and stay the same.
+
+A few Formspree-specific details baked into the markup:
+- `_subject` is a hidden field whose value gets rewritten by `js/main.js` (`initContactForm`)
+  right before submit, based on the selected Inquiry Type — so a "Consultation" inquiry arrives
+  with a different subject line than a "Request a Quote" one, letting the team triage by subject
+  alone without opening every email.
+- `_gotcha` is Formspree's conventional honeypot field name — real users never see or fill it
+  (hidden via CSS), so any submission with it filled is spam and gets silently dropped, both by
+  our own client-side check and by Formspree's server-side filter.
+- Formspree auto-detects the field named `email` as the reply-to address — no extra config needed.
+- The JS submit handler checks `response.ok && data.ok` (Formspree's success shape) rather than
+  the `data.success` shape used by some other form backends — if you ever swap providers again,
+  re-check this in `initContactForm`.
+
+Free Formspree plans cap monthly submissions — check the dashboard at formspree.io if the form
+ever appears to silently stop delivering.
 
 ## 3. Edit translations
 All copy lives in `lang/en.json`, `lang/de.json`, `lang/zh.json`. Each HTML element that should

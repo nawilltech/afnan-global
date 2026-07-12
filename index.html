@@ -408,19 +408,21 @@
         </div>
       </div>
       <div class="col-lg-7 reveal">
-        <form id="contactForm" class="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+        <form id="contactForm" class="contact-form" action="https://formspree.io/f/xgogwbql" method="POST" novalidate>
           <!--
-            Web3Forms setup:
-            1. Get a free access key at https://web3forms.com (no signup required, just enter your email).
-            2. Replace the value below with your real access key.
-            3. Prefer Form.io instead? Change the form "action" to your Form.io endpoint URL
-               and keep the same field names, or adjust js/main.js submit handler accordingly.
+            Formspree setup:
+            This form posts to the Afnan Global Imports Formspree endpoint (https://formspree.io/f/xgogwbql).
+            No access key needed — the endpoint URL itself is the credential. To point this at a
+            different Formspree form, just swap the "action" URL above.
+            _subject is rewritten per inquiry type in js/main.js before submit (see initContactForm).
+            _gotcha is Formspree's conventional honeypot field name — left blank by humans, and any
+            submission with it filled is silently dropped both client-side (see js/main.js) and by
+            Formspree itself server-side.
           -->
-          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY_HERE">
-          <input type="hidden" name="subject" value="New Quote Request — Afnan Global Imports Website">
-          <input type="hidden" name="from_name" value="Afnan Global Imports Website">
+          <input type="hidden" name="_subject" value="New Quote Request — Afnan Global Imports Website">
+          <!-- Formspree auto-detects the "email" field below as the reply-to address. -->
           <!-- Honeypot spam field -->
-          <input type="text" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
 
           <div class="row g-3">
             <div class="col-12">

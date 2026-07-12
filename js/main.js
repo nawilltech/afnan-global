@@ -135,7 +135,7 @@
     });
   }
 
-  /* ---------- Contact form (Web3Forms) ---------- */
+  /* ---------- Contact form (Formspree) ---------- */
   function initContactForm() {
     var form = document.getElementById('contactForm');
     if (!form) return;
@@ -157,15 +157,8 @@
       }
 
       // Honeypot: if filled, silently drop the submission (bot behavior).
-      var honeypot = form.querySelector('input[name="botcheck"]');
+      var honeypot = form.querySelector('input[name="_gotcha"]');
       if (honeypot && honeypot.value) {
-        return;
-      }
-
-      var accessKey = form.querySelector('input[name="access_key"]').value;
-      if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY_HERE') {
-        errorBox.classList.remove('d-none');
-        console.warn('Web3Forms access_key is not configured. See README for setup instructions.');
         return;
       }
 
@@ -178,7 +171,7 @@
         partnership: 'Partnership Inquiry'
       };
       var inquiryType = form.querySelector('select[name="inquiry_type"]');
-      var subjectField = form.querySelector('input[name="subject"]');
+      var subjectField = form.querySelector('input[name="_subject"]');
       if (inquiryType && subjectField) {
         var label = inquirySubjects[inquiryType.value] || inquirySubjects.quote;
         subjectField.value = label + ' — Afnan Global Imports Website';
@@ -187,17 +180,18 @@
       setLoading(true);
 
       var formData = new FormData(form);
-      var payload = Object.fromEntries(formData.entries());
 
       fetch(form.action, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(payload)
+        headers: { Accept: 'application/json' },
+        body: formData
       })
-        .then(function (res) { return res.json(); })
-        .then(function (data) {
+        .then(function (res) {
+          return res.json().then(function (data) { return { ok: res.ok, data: data }; });
+        })
+        .then(function (result) {
           setLoading(false);
-          if (data.success) {
+          if (result.ok && result.data.ok) {
             successBox.classList.remove('d-none');
             form.reset();
             form.classList.remove('was-validated');
