@@ -109,12 +109,6 @@
         <p class="hero-subline reveal" data-i18n="hero.subline">We supply raw materials, petrochemical products, electronics, industrial machinery and automotive parts — and source virtually any product on your behalf through our partner network across China and the world.</p>
         <div class="hero-cta-group reveal" id="heroCtaGroup">
           <a href="#contact" class="btn btn-accent btn-lg" data-i18n="hero.cta_quote">Request a Quote</a>
-          <a href="https://wa.me/971543241845" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg" id="heroWhatsapp" aria-label="Contact us on WhatsApp">
-            <i class="bi bi-whatsapp"></i> <span data-i18n="hero.cta_whatsapp">WhatsApp Us</span>
-          </a>
-          <a href="#contact" class="btn btn-wechat btn-lg" id="heroWechat" aria-label="Contact us on WeChat">
-            <i class="bi bi-wechat"></i> <span data-i18n="hero.cta_wechat">WeChat</span>
-          </a>
         </div>
       </div>
     </div>
@@ -360,54 +354,8 @@
       <h2 data-i18n="contact.title">Contact Us</h2>
       <p class="section-subtitle-dark" data-i18n="contact.subtitle">Send us your request and we'll respond with a quotation as soon as possible.</p>
     </div>
-    <div class="row g-5">
-      <div class="col-lg-5 reveal">
-        <div class="contact-info">
-          <div class="contact-map">
-            <iframe title="Afnan Global Imports LLC location on Google Maps" src="https://www.google.com/maps?q=Industrial+Area+2,+Sharjah,+United+Arab+Emirates&output=embed" width="100%" height="230" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-          </div>
-          <div class="contact-detail">
-            <i class="bi bi-geo-alt-fill"></i>
-            <div>
-              <span class="contact-label" data-i18n="contact.address_label">Address</span>
-              <p data-i18n="contact.address">Shop 32, Street 11, Industrial Area 2, Industrial Area, Sharjah, United Arab Emirates</p>
-            </div>
-          </div>
-          <!-- Temporarily removed at client's request
-          <div class="contact-detail">
-            <i class="bi bi-telephone-fill"></i>
-            <div>
-              <span class="contact-label" data-i18n="contact.phone_label">Phone</span>
-              <p><a href="tel:+971543241845">+971 54 324 1845</a></p>
-            </div>
-          </div>
-          -->
-          <div class="contact-detail">
-            <i class="bi bi-envelope-fill"></i>
-            <div>
-              <span class="contact-label" data-i18n="contact.email_label">Email</span>
-              <p><a href="mailto:sales@afnanglobalimport.com">sales@afnanglobalimport.com</a></p>
-              <p><a href="mailto:afnanglobalimport@gmail.com">afnanglobalimport@gmail.com</a></p>
-            </div>
-          </div>
-          <div class="contact-buttons" id="contactButtons">
-            <a href="https://wa.me/971543241845" target="_blank" rel="noopener" class="btn btn-whatsapp w-100" id="contactWhatsapp" aria-label="Contact us on WhatsApp">
-              <i class="bi bi-whatsapp"></i> <span data-i18n="hero.cta_whatsapp">WhatsApp Us</span>
-            </a>
-            <div class="wechat-qr-box" id="contactWechat">
-              <span class="contact-label" data-i18n="contact.wechat_label">WeChat</span>
-              <div class="wechat-qr-frame">
-                <img src="assets/contact/wechat-qr.png" alt="Afnan Global Imports WeChat QR code" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                <div class="wechat-qr-placeholder" style="display:none;">
-                  <i class="bi bi-qr-code"></i>
-                  <span data-i18n="contact.wechat_placeholder">WeChat QR</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-7 reveal">
+    <div class="row g-5 justify-content-center">
+      <div class="col-lg-8 reveal">
         <form id="contactForm" class="contact-form" action="https://formspree.io/f/xgogwbql" method="POST" novalidate>
           <!--
             Formspree setup:
@@ -466,7 +414,7 @@
             </div>
             <div class="col-12">
               <div class="alert alert-success d-none" id="formSuccess" role="alert" data-i18n="contact.form_success">Thank you! Your request has been sent. We'll get back to you shortly.</div>
-              <div class="alert alert-danger d-none" id="formError" role="alert" data-i18n="contact.form_error">Something went wrong. Please try again or contact us directly via WhatsApp or email.</div>
+              <div class="alert alert-danger d-none" id="formError" role="alert" data-i18n="contact.form_error">Something went wrong. Please try again later.</div>
             </div>
           </div>
         </form>
@@ -506,12 +454,7 @@
       <div class="col-lg-3">
         <h4 data-i18n="footer.contact_title">Contact</h4>
         <ul class="footer-contact">
-          <li><i class="bi bi-geo-alt-fill"></i><span data-i18n="contact.address">Shop 32, Street 11, Industrial Area 2, Industrial Area, Sharjah, United Arab Emirates</span></li>
-          <!-- Temporarily removed at client's request
-          <li><i class="bi bi-telephone-fill"></i><a href="tel:+971543241845">+971 54 324 1845</a></li>
-          -->
-          <li><i class="bi bi-envelope-fill"></i><a href="mailto:sales@afnanglobalimport.com">sales@afnanglobalimport.com</a></li>
-          <li><i class="bi bi-envelope-fill"></i><a href="mailto:afnanglobalimport@gmail.com">afnanglobalimport@gmail.com</a></li>
+          <li><a href="#contact" data-i18n="footer.contact_form_link">Send us a message</a></li>
         </ul>
         <div class="lang-switcher footer-lang-switcher" aria-label="Language switcher">
           <button type="button" class="lang-btn" data-lang="en">EN</button>
@@ -526,11 +469,6 @@
     <p class="footer-copyright">© 2026 Afnan Global Imports LLC. <span data-i18n="footer.rights">All rights reserved.</span></p>
   </div>
 </footer>
-
-<!-- Floating WhatsApp button -->
-<a href="https://wa.me/971543241845" target="_blank" rel="noopener" class="whatsapp-float" id="floatWhatsapp" aria-label="Chat with us on WhatsApp">
-  <i class="bi bi-whatsapp"></i>
-</a>
 
 <!-- Back to top -->
 <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">

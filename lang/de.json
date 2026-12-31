@@ -14,9 +14,7 @@
   "hero": {
     "headline": "Internationale Beschaffung, Import- und Handelsberatung",
     "subline": "Wir liefern Rohstoffe, petrochemische Produkte, Elektronik, Industriemaschinen und Automobilteile — und beschaffen praktisch jedes Produkt in Ihrem Auftrag über unser Partnernetzwerk in China und weltweit.",
-    "cta_quote": "Angebot anfordern",
-    "cta_whatsapp": "WhatsApp kontaktieren",
-    "cta_wechat": "WeChat"
+    "cta_quote": "Angebot anfordern"
   },
   "about": {
     "eyebrow": "Wer wir sind",
@@ -75,12 +73,6 @@
     "eyebrow": "Kontaktieren Sie uns",
     "title": "Kontakt",
     "subtitle": "Senden Sie uns Ihre Anfrage, und wir melden uns so schnell wie möglich mit einem Angebot.",
-    "address_label": "Adresse",
-    "address": "Shop 32, Street 11, Industrial Area 2, Industrial Area, Sharjah, Vereinigte Arabische Emirate",
-    "phone_label": "Telefon",
-    "email_label": "E-Mail",
-    "wechat_label": "WeChat",
-    "wechat_placeholder": "WeChat-QR-Code",
     "form_inquiry_type": "Art der Anfrage",
     "form_inquiry_quote": "Angebot anfordern",
     "form_inquiry_consultation": "Beratung",
@@ -100,13 +92,14 @@
     "form_required": "Dieses Feld ist erforderlich.",
     "form_submit": "Anfrage senden",
     "form_success": "Vielen Dank! Ihre Anfrage wurde gesendet. Wir melden uns in Kürze bei Ihnen.",
-    "form_error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder kontaktieren Sie uns direkt über WhatsApp oder E-Mail."
+    "form_error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut."
   },
   "footer": {
     "blurb": "Afnan Global Imports LLC ist eine Handels-, Import- und Beschaffungsberatung, die Käufer im gesamten GCC-Raum mit vertrauenswürdigen Partnern weltweit verbindet.",
     "quick_links_title": "Schnellzugriff",
     "useful_links_title": "Nützliche Links",
     "contact_title": "Kontakt",
+    "contact_form_link": "Senden Sie uns eine Nachricht",
     "chamber": "Handelskammer Sharjah",
     "customs": "Dubai Zollbehörde",
     "dpworld": "DP World",

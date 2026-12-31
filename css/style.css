@@ -11,8 +11,6 @@
   --bg-light: #F7F8FA;
   --text: #1F2937;
   --white: #FFFFFF;
-  --whatsapp: #25D366;
-  --wechat: #07C160;
 
   --font-heading: 'Poppins', 'Noto Sans SC', sans-serif;
   --font-body: 'Inter', 'Noto Sans SC', sans-serif;
@@ -72,28 +70,6 @@ img { max-width: 100%; display: block; }
   color: var(--primary-dark);
   transform: translateY(-2px);
 }
-
-.btn-whatsapp {
-  background-color: var(--whatsapp);
-  border-color: var(--whatsapp);
-  color: var(--white);
-  font-weight: 600;
-  border-radius: 50px;
-  padding: 0.7rem 1.75rem;
-  transition: var(--transition);
-}
-.btn-whatsapp:hover, .btn-whatsapp:focus { filter: brightness(0.92); color: var(--white); transform: translateY(-2px); }
-
-.btn-wechat {
-  background-color: var(--wechat);
-  border-color: var(--wechat);
-  color: var(--white);
-  font-weight: 600;
-  border-radius: 50px;
-  padding: 0.7rem 1.75rem;
-  transition: var(--transition);
-}
-.btn-wechat:hover, .btn-wechat:focus { filter: brightness(0.92); color: var(--white); transform: translateY(-2px); }
 
 /* ============ Navbar ============ */
 .navbar {
@@ -399,38 +375,6 @@ img { max-width: 100%; display: block; }
 .why-item i { color: var(--accent-light); margin-top: 0.2rem; }
 
 /* ============ Contact ============ */
-.contact-map { border-radius: var(--radius); overflow: hidden; margin-bottom: 1.75rem; box-shadow: var(--shadow-sm); }
-.contact-detail {
-  display: flex;
-  gap: 1rem;
-  align-items: flex-start;
-  margin-bottom: 1.25rem;
-}
-.contact-detail i { color: var(--accent-light); font-size: 1.2rem; margin-top: 0.2rem; }
-.contact-label { display: block; font-weight: 700; color: var(--white); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.15rem; }
-.contact-detail p, .contact-detail a { color: rgba(255,255,255,0.85); margin: 0; }
-.contact-detail p:not(:last-child) { margin-bottom: 0.2rem; }
-.contact-detail a:hover { color: var(--accent-light); }
-
-.contact-buttons { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 1.5rem; }
-.wechat-qr-box { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: var(--radius); padding: 1.25rem; text-align: center; }
-.wechat-qr-frame {
-  margin-top: 0.75rem;
-  width: 190px; height: 190px;
-  margin-left: auto; margin-right: auto;
-  background: var(--white);
-  border-radius: 10px;
-  padding: 10px;
-  display: flex; align-items: center; justify-content: center;
-  overflow: hidden;
-}
-.wechat-qr-frame img { width: 100%; height: 100%; object-fit: contain; }
-.wechat-qr-placeholder {
-  display: flex; flex-direction: column; align-items: center; gap: 0.4rem;
-  color: #9AA5B1; font-size: 0.8rem; font-weight: 600;
-}
-.wechat-qr-placeholder i { font-size: 2rem; }
-
 .contact-form {
   background: var(--white);
   border-radius: var(--radius);
@@ -473,26 +417,10 @@ img { max-width: 100%; display: block; }
 .footer-copyright { font-size: 0.85rem; text-align: center; margin: 0; color: rgba(255,255,255,0.6); }
 
 /* ============ Floating buttons ============ */
-.whatsapp-float {
-  position: fixed;
-  bottom: 1.75rem;
-  right: 1.75rem;
-  width: 58px; height: 58px;
-  background: var(--whatsapp);
-  color: var(--white);
-  border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 1.6rem;
-  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
-  z-index: 1000;
-  transition: var(--transition);
-}
-.whatsapp-float:hover { transform: scale(1.08); color: var(--white); }
-
 .back-to-top {
   position: fixed;
   bottom: 1.75rem;
-  right: 5.5rem;
+  right: 1.75rem;
   width: 46px; height: 46px;
   background: var(--primary);
   color: var(--white);

@@ -14,9 +14,7 @@
   "hero": {
     "headline": "International Sourcing, Import & Trade Consultancy",
     "subline": "We supply raw materials, petrochemical products, electronics, industrial machinery and automotive parts — and source virtually any product on your behalf through our partner network across China and the world.",
-    "cta_quote": "Request a Quote",
-    "cta_whatsapp": "WhatsApp Us",
-    "cta_wechat": "WeChat"
+    "cta_quote": "Request a Quote"
   },
   "about": {
     "eyebrow": "Who We Are",
@@ -75,12 +73,6 @@
     "eyebrow": "Get In Touch",
     "title": "Contact Us",
     "subtitle": "Send us your request and we'll respond with a quotation as soon as possible.",
-    "address_label": "Address",
-    "address": "Shop 32, Street 11, Industrial Area 2, Industrial Area, Sharjah, United Arab Emirates",
-    "phone_label": "Phone",
-    "email_label": "Email",
-    "wechat_label": "WeChat",
-    "wechat_placeholder": "WeChat QR",
     "form_inquiry_type": "Inquiry Type",
     "form_inquiry_quote": "Request a Quote",
     "form_inquiry_consultation": "Consultation",
@@ -100,13 +92,14 @@
     "form_required": "This field is required.",
     "form_submit": "Send Request",
     "form_success": "Thank you! Your request has been sent. We'll get back to you shortly.",
-    "form_error": "Something went wrong. Please try again or contact us directly via WhatsApp or email."
+    "form_error": "Something went wrong. Please try again later."
   },
   "footer": {
     "blurb": "Afnan Global Imports LLC is a general trading, import and sourcing consultancy connecting buyers across the GCC with trusted partners worldwide.",
     "quick_links_title": "Quick Links",
     "useful_links_title": "Useful Links",
     "contact_title": "Contact",
+    "contact_form_link": "Send us a message",
     "chamber": "Sharjah Chamber of Commerce",
     "customs": "Dubai Customs",
     "dpworld": "DP World",

@@ -14,9 +14,7 @@
   "hero": {
     "headline": "国际采购、进口与贸易咨询服务",
     "subline": "我们提供原材料、石化产品、电子产品、工业机械及汽车配件，并通过遍布中国及全球的合作伙伴网络，代表客户采购几乎任何产品。",
-    "cta_quote": "获取报价",
-    "cta_whatsapp": "WhatsApp 咨询",
-    "cta_wechat": "微信咨询"
+    "cta_quote": "获取报价"
   },
   "about": {
     "eyebrow": "公司简介",
@@ -75,12 +73,6 @@
     "eyebrow": "联系我们",
     "title": "联系我们",
     "subtitle": "请提交您的需求，我们将尽快为您提供报价。",
-    "address_label": "地址",
-    "address": "阿联酋沙迦工业区2区11街32号商铺（Shop 32, Street 11, Industrial Area 2, Industrial Area, Sharjah, United Arab Emirates）",
-    "phone_label": "电话",
-    "email_label": "邮箱",
-    "wechat_label": "微信",
-    "wechat_placeholder": "微信二维码",
     "form_inquiry_type": "咨询类型",
     "form_inquiry_quote": "获取报价",
     "form_inquiry_consultation": "咨询服务",
@@ -100,13 +92,14 @@
     "form_required": "此项为必填项。",
     "form_submit": "提交需求",
     "form_success": "感谢您的提交！我们已收到您的请求，将尽快与您联系。",
-    "form_error": "提交失败，请重试，或直接通过 WhatsApp 或邮箱与我们联系。"
+    "form_error": "提交失败，请稍后重试。"
   },
   "footer": {
     "blurb": "阿弗南环球贸易有限公司是一家综合贸易、进口与采购咨询公司，致力于将海湾地区采购商与全球可信赖的合作伙伴连接起来。",
     "quick_links_title": "快速链接",
     "useful_links_title": "常用链接",
     "contact_title": "联系方式",
+    "contact_form_link": "给我们留言",
     "chamber": "沙迦工商会",
     "customs": "迪拜海关",
     "dpworld": "DP World 环球港务",

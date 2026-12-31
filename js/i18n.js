@@ -79,34 +79,7 @@
 
     document.body.classList.toggle('lang-zh', lang === 'zh');
 
-    // On Chinese, prioritize WeChat over WhatsApp per market preference.
-    reorderContactChannels(lang);
-
     document.dispatchEvent(new CustomEvent('afnan:langchange', { detail: { lang: lang } }));
-  }
-
-  function reorderContactChannels(lang) {
-    var heroGroup = document.getElementById('heroCtaGroup');
-    var heroWechat = document.getElementById('heroWechat');
-    var heroWhatsapp = document.getElementById('heroWhatsapp');
-    if (heroGroup && heroWechat && heroWhatsapp) {
-      if (lang === 'zh') {
-        heroGroup.insertBefore(heroWechat, heroWhatsapp);
-      } else {
-        heroGroup.insertBefore(heroWhatsapp, heroWechat);
-      }
-    }
-
-    var contactButtons = document.getElementById('contactButtons');
-    var contactWechat = document.getElementById('contactWechat');
-    var contactWhatsapp = document.getElementById('contactWhatsapp');
-    if (contactButtons && contactWechat && contactWhatsapp) {
-      if (lang === 'zh') {
-        contactButtons.insertBefore(contactWechat, contactWhatsapp);
-      } else {
-        contactButtons.insertBefore(contactWhatsapp, contactWechat);
-      }
-    }
   }
 
   function setLang(lang) {
