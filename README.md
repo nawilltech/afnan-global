@@ -98,19 +98,35 @@ contact email domain) — update those two fields once the real production domai
 consider adding a `<link rel="canonical">` tag at that point too (skipped for now since guessing
 wrong would be worse than omitting it).
 
-## 6. Deploy to Vercel
-No build step required — this is a static site.
+## 6. Deployment
 
-**Via CLI:**
-```bash
-npm i -g vercel   # if not already installed
-cd afnan-global
-vercel            # follow prompts, choose "Other" framework preset
-vercel --prod     # promote to production
-```
+**Host:** Vercel, connected directly to this GitHub repo — no build step, no GitHub Actions
+workflow (the previous cPanel SSH-deploy workflow and its manual fallback doc have been removed;
+the site no longer lives on cPanel). Framework preset: "Other" (static site, root served as-is,
+no build command or output directory override).
 
-**Via dashboard:** push this folder to a GitHub repo, then import it at vercel.com/new. Framework
-preset: "Other". No build command, no output directory override needed (root is served as-is).
+**CI/CD:** Vercel's own Git integration watches the `main` branch — every push (merge or direct
+commit) triggers a new production deployment automatically, no extra config needed in this repo.
+To confirm it's still wired up: Vercel dashboard → Project → Settings → Git should show this repo
+connected with Production Branch set to `main`. The Deployments tab lists one deployment per push,
+each tied to its commit SHA, so you can always trace a live change back to a commit.
 
-The same folder deploys just as easily to Netlify (drag-and-drop the folder, or `netlify deploy`)
-or any cPanel/static host — just upload the contents of this directory to the web root.
+**Domain:** `afnanglobalimport.com`, registered at DomainKing (domainking.ng). Nameservers are
+DomainKing's own defaults (`dan1.host-ww.net`, `dan2.host-ww.net`) — the domain is **not**
+delegated to Vercel's nameservers, so DNS records are managed at DomainKing, not in the Vercel
+dashboard. `www.afnanglobalimport.com` is the primary/canonical domain in Vercel; the bare apex
+redirects to it (308).
+
+**DNS records at DomainKing** (Project → Settings → Domains in Vercel is the source of truth —
+re-check there if the domain is ever re-pointed, since Vercel can assign a different value per
+project):
+| Type  | Name | Value |
+|-------|------|-------|
+| A     | `@`  | `216.198.79.1` (Vercel anycast IP) |
+| CNAME | `www`| `29a9e860ec9078f0.vercel-dns-017.com.` |
+
+**SSL:** issued and auto-renewed by Vercel via an HTTP-01 challenge against the records above.
+Don't point nameservers at Vercel's (`ns1`/`ns2.vercel-dns.com`) without finishing the switch —
+a half-migrated state (NS pointed at Vercel, zone not actually delegated) previously left the
+domain stuck with a "DNS zone not enabled, cannot solve dns-01 ACME cert challenge" error until
+the domain was removed and re-added in the Vercel dashboard.
