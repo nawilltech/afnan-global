@@ -89,21 +89,21 @@ hex values (deep navy `#0A2540`, gold `#C9A227`, etc.) with an inline comment. R
 final values from the brand kit; every component references these variables, so the whole site
 updates automatically.
 
-## 5. SEO — confirm the domain once deployed
+## 5. SEO
 The `<title>` and meta description were tightened to fit within Google's ~60/~160 character
 display limits (the originals were being truncated in search results), and an `Organization`
 JSON-LD block was added in `<head>` for richer search/Knowledge Graph eligibility. The JSON-LD
-`url` and `logo` fields currently assume `https://www.afnanglobalimport.com/` (inferred from the
-contact email domain) — update those two fields once the real production domain is confirmed, and
-consider adding a `<link rel="canonical">` tag at that point too (skipped for now since guessing
-wrong would be worse than omitting it).
+`url` and `logo` fields are set to `https://www.afnanglobalimport.com/`, matching the confirmed
+production domain (see Deployment below) — no longer a placeholder.
 
 ## 6. Deployment
 
 **Host:** Vercel, connected directly to this GitHub repo — no build step, no GitHub Actions
 workflow (the previous cPanel SSH-deploy workflow and its manual fallback doc have been removed;
 the site no longer lives on cPanel). Framework preset: "Other" (static site, root served as-is,
-no build command or output directory override).
+no build command or output directory override). The repo must stay **public** (or Vercel's
+GitHub App must be explicitly granted access to it) — deploys silently failed while the repo was
+private and the app lacked access.
 
 **CI/CD:** Vercel's own Git integration watches the `main` branch — every push (merge or direct
 commit) triggers a new production deployment automatically, no extra config needed in this repo.
